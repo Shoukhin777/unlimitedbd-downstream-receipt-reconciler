@@ -1,0 +1,129 @@
+[
+  [
+    {
+      "job": {
+        "id": "job-a",
+        "link": "handler-1",
+        "state": "held"
+      },
+      "receipt": {
+        "id": "handler-1",
+        "state": "done",
+        "verified": true
+      }
+    },
+    {
+      "state": "done",
+      "replay": false
+    }
+  ],
+  [
+    {
+      "job": {
+        "id": "job-a",
+        "link": "handler-1",
+        "state": "running"
+      },
+      "receipt": {}
+    },
+    {
+      "state": "held",
+      "reason": "missing_receipt",
+      "replay": false
+    }
+  ],
+  [
+    {
+      "job": {
+        "id": "job-a",
+        "link": "handler-1",
+        "state": "waiting"
+      },
+      "receipt": {
+        "id": "wrong",
+        "state": "done",
+        "verified": true
+      }
+    },
+    {
+      "state": "held",
+      "reason": "receipt_unverified"
+    }
+  ],
+  [
+    {
+      "job": {
+        "id": "job-a",
+        "link": "handler-1",
+        "state": "waiting"
+      },
+      "receipt": {
+        "id": "handler-1",
+        "state": "done",
+        "verified": false
+      }
+    },
+    {
+      "state": "held"
+    }
+  ],
+  [
+    {
+      "job": {
+        "id": "job-a",
+        "link": "handler-1",
+        "state": "waiting"
+      },
+      "receipt": {
+        "id": "handler-1",
+        "state": "running",
+        "verified": true
+      }
+    },
+    {
+      "state": "waiting"
+    }
+  ],
+  [
+    {
+      "job": {
+        "id": "job-a",
+        "link": "handler-1",
+        "state": "held"
+      },
+      "receipt": {
+        "id": "handler-1",
+        "state": "paused",
+        "verified": true
+      }
+    },
+    {
+      "state": "held"
+    }
+  ],
+  [
+    {
+      "job": {
+        "id": "job-a",
+        "link": null,
+        "state": "queued"
+      },
+      "receipt": {}
+    },
+    {
+      "state": "queued",
+      "replay": false
+    }
+  ],
+  [
+    {
+      "job": {
+        "id": "job-a",
+        "link": "handler-1",
+        "state": "unknown"
+      },
+      "receipt": {}
+    },
+    null
+  ]
+]

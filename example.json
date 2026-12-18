@@ -1,0 +1,12 @@
+{
+  "job": {
+    "id": "job-a",
+    "link": "handler-1",
+    "state": "held"
+  },
+  "receipt": {
+    "id": "handler-1",
+    "state": "done",
+    "verified": true
+  }
+}

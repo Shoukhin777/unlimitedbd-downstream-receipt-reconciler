@@ -1,0 +1,11 @@
+# Downstream Receipt Reconciler
+
+> Reconcile an orchestrator state against a previously reserved downstream receipt without replaying ambiguous work.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Read-only state recommendation. A receipt is only as trustworthy as its authenticated source; this tool neither dispatches nor retries.
